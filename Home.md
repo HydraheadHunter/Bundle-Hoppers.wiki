@@ -8,7 +8,7 @@ A hopper pushing items into a decorated pot that is filled with a bundle will pu
 If the decorated pot being inserted into is made of 3 or more Sherds (not bricks), the hopper will only insert into the bundle items that the bundle already contains. That is, if a bundle has two of each of the wool blocks, any wool block that goes through the hopper will be able to be pushed into the bundle, but no non-wool blocks will be.
 
 ## Hoppers extract from Bundles
-A hopper extracting items from a decorated pot that has a bundle in it will extract items from the bundle first. Items will be extracted, as able, taking one item at a time from the largest stack inside the bundle.
+A hopper extracting items from a decorated pot that has a bundle in it will extract items from the bundle first. Items will be extracted, as able, taking one item at a time from the largest stack inside the bundle. Once the bundle is empty, the bundle will be extracted from the decorated pot too.
 
 ## Comparators Read Bundle Fullness
 A comparator reading from a decorated pot which contains a bundle will, instead of constantly outputting 15, output a reading based on the bundle's fullness: It will always output a minimum reading of 1.
