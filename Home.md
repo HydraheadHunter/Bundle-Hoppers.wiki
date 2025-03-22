@@ -28,4 +28,4 @@ I ain't giving the decorated pots a UI. Dats too much work and kinda defeats the
 
 # Videos
 
-There are two videos demonstrating features for this mod: one demonstrating (basic inserting, extracting, comparator reading, and pot placement)[https://youtu.be/X2xzgN1UHSg] features, and a second demonstrating [the strict insert](https://youtu.be/_naW0y8hD-0) feature.
+There are two videos demonstrating features for this mod: one demonstrating [basic inserting, extracting, comparator reading, and automatic pot placement](https://youtu.be/X2xzgN1UHSg) features, and a second demonstrating [the strict insert](https://youtu.be/_naW0y8hD-0) feature.
