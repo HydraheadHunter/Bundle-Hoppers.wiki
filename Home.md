@@ -26,3 +26,6 @@ Currently there is no visual distinction between an empty decorated pot, and a d
 # Not Planned Features.
 I ain't giving the decorated pots a UI. Dats too much work and kinda defeats the point of em if you ask me. If y'all wanna go at it, have fun.
 
+# Videos
+
+There are two videos demonstrating features for this mod: one demonstrating (basic inserting, extracting, comparator reading, and pot placement)[https://youtu.be/X2xzgN1UHSg] features, and a second demonstrating [the strict insert](https://youtu.be/_naW0y8hD-0) feature.
